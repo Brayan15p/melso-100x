@@ -1,6 +1,6 @@
 # Melso 100x
 
-[Léelo en español](README.es.md)
+[See it as a website](https://melso-100x.vercel.app) · [Léelo en español](README.es.md)
 
 *Some things in the future deserve to be brought into the present. This is one of them.*
 
@@ -45,6 +45,7 @@ I called this repo 100x and my own model stops at 92x. I could have moved one nu
 | [improve.md](improve.md) | What I would fix, said with respect |
 | [experiment.md](experiment.md) | Ten gestorías, 14 days, and permission to be wrong |
 | [kit/](kit/gestorias.es.md) | The call, the promise and the questions, ready to use on Monday |
+| [kit/introducciones](kit/introducciones.es.md) | How I would bring the first customer, by introduction |
 | [model.py](model.py) | The arithmetic. Break it, please |
 | [My CV](Brayan_Pedraza_CV_Melso.pdf) | It has a hidden line |
 
