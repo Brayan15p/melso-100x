@@ -38,6 +38,8 @@ I called this repo 100x and my own model stops at 92x. I could have moved one nu
 | Read | What it is |
 |---|---|
 | [strategy.md](strategy.md) | The plan, the 90 days, the sources and my guesses |
+| [acquisition.md](acquisition.md) | How they win customers today, five niches and 14 days, one by one |
+| [tailwinds.md](tailwinds.md) | The laws and the allies that can help |
 | [companies.md](companies.md) | Who to win first, and how |
 | [countries.md](countries.md) | Portugal, France and what must be true before going |
 | [improve.md](improve.md) | What I would fix, said with respect |

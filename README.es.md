@@ -38,6 +38,8 @@ Llamé a este repo 100x y mi propio modelo se queda en 92x. Podía mover un núm
 | Archivo | Qué es |
 |---|---|
 | [strategy.md](strategy.md) | El plan, los 90 días, las fuentes y mis supuestos |
+| [acquisition.md](acquisition.md) | Cómo consiguen clientes hoy, cinco nichos y 14 días, uno por uno |
+| [tailwinds.md](tailwinds.md) | Las leyes y los aliados que pueden ayudar |
 | [companies.md](companies.md) | A qué empresas ganar primero y cómo |
 | [countries.md](countries.md) | Portugal, Francia y qué debe ser cierto antes de ir |
 | [improve.md](improve.md) | Lo que yo arreglaría, dicho con respeto |

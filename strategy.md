@@ -19,7 +19,7 @@ Two reasons to panic-buy a tax service just got weaker:
 - **VERI\*FACTU moved to 6 October 2028.** The 2027 deadline is gone, and with it the easiest ad in the category.
 - **Small businesses can choose one VAT return a year.** From 2027, those with turnover up to €85,000 can opt in, with three fixed payments on account. Fewer quarterly returns means less of what a monthly fee is sold on.
 
-When deadlines stop bringing customers, trust has to.
+The pressure moved to bigger companies: those above €8M must issue e-invoices from 6 October 2027. For everyone else, trust has to do the work. More in [tailwinds.md](tailwinds.md).
 
 ## The numbers
 

@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Melso 100x · Brayan Pedraza</title>
+<meta name="description" content="An independent growth plan for Melso, by Brayan Pedraza.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Geist:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070708;--ink:#F2EEE6;--dim:#A5A098;--line:#ffffff1c;--aur:linear-gradient(100deg,#7FB2FF,#B69CFF 50%,#FFB38A);--disp:"Bodoni Moda",Didot,Georgia,serif}
+*{box-sizing:border-box;margin:0}
+html{overflow-x:clip;scroll-behavior:smooth;background:var(--bg)}
+body{font:400 18px/1.6 Geist,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;overflow-x:clip}
+[lang=es] .en,[lang=en] .es{display:none}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #B69CFF;outline-offset:4px;border-radius:4px}
+.w{width:min(1080px,100% - 48px);margin:auto}
+header{display:flex;justify-content:space-between;align-items:center;padding:24px 0;font-size:16px}
+header a{text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:99px;padding:8px 18px;cursor:pointer;min-height:44px}
+h1,h2,.big{font-family:var(--disp);font-weight:500;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(46px,8.6vw,118px);line-height:1;padding-bottom:.12em;background:linear-gradient(100deg,#fff 0%,#8d8d95 22%,#fff 38%,#b9b4ff 55%,#ffd0b3 68%,#fff 82%,#8d8d95 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:s 14s ease-in-out infinite alternate}
+@keyframes s{to{background-position:100% 0}}
+.hero{padding:clamp(64px,12vh,140px) 0 96px;position:relative}
+.hero:before{content:"";position:absolute;inset:-20% -30% auto 30%;height:620px;background:radial-gradient(closest-side,#7f8cff33,#ffb38a14 60%,transparent);z-index:-1}
+.lead{font-size:clamp(20px,2.3vw,26px);line-height:1.45;max-width:34em;margin-top:32px;color:#d9d4cb}
+section{padding:88px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(34px,5vw,60px);line-height:1.08;max-width:16em;margin-bottom:24px}
+.sub{max-width:38em;color:var(--dim);margin-bottom:44px}
+.rows{display:grid}
+.row{display:grid;grid-template-columns:minmax(200px,1fr) 2fr;gap:8px 40px;padding:24px 0;border-top:1px solid var(--line)}
+.row b{font-weight:600;font-size:20px;line-height:1.35}
+.row p{color:#cfcac1}
+.sim{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;background:linear-gradient(150deg,#ffffff12,#ffffff05);border:1px solid var(--line);border-radius:28px;padding:clamp(24px,4vw,56px)}
+.big{font-size:clamp(84px,15vw,190px);line-height:.95;background:var(--aur);-webkit-background-clip:text;background-clip:text;color:transparent;font-variant-numeric:lining-nums tabular-nums}
+label{display:block;margin-bottom:22px}
+label span{display:flex;justify-content:space-between;gap:16px;margin-bottom:6px}
+output{font-variant-numeric:tabular-nums;font-weight:600}
+input[type=range]{width:100%;height:32px;accent-color:#B69CFF;cursor:pointer}
+.note{color:var(--dim);font-size:16px;margin-top:16px;max-width:36em}
+.presets{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+ol.days{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0 32px}
+ol.days li{border-top:1px solid var(--line);padding:20px 0 28px}
+ol.days i{font:500 38px/1 var(--disp);display:block;margin-bottom:10px;font-variant-numeric:lining-nums}
+.letter{max-width:34em;font-size:clamp(20px,2.2vw,24px);line-height:1.6}
+.letter p+p{margin-top:1.1em}
+.letter .end{font:500 clamp(32px,4.6vw,54px)/1.15 var(--disp);margin-top:1.2em!important}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+.links a{border:1px solid var(--line);border-radius:99px;padding:12px 22px;text-decoration:none}
+.links a:first-child{background:var(--ink);color:#111;border-color:var(--ink)}
+.links a:hover,button:hover{border-color:#fff}
+footer{padding:40px 0 64px;color:var(--dim);font-size:16px;border-top:1px solid var(--line)}
+::selection{background:#B69CFF;color:#111}
+@media(max-width:760px){.row,.sim{grid-template-columns:1fr}.sim{gap:32px}section{padding:64px 0}}
+@media(prefers-reduced-motion:reduce){h1{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="w">
+<header><a href="https://brayanpedraza.com">Brayan Pedraza</a><button id="lang" type="button">English</button></header>
+<main>
+<div class="hero">
+<h1><span class="es">Tus próximos 99.000 clientes ya confían en alguien.</span><span class="en">Your next 99,000 customers already trust someone.</span></h1>
+<p class="lead"><span class="es">Nadie mira atrás en su vida y desea haber hecho más papeleo. Creo que Melso puede devolverle esos domingos a mucha gente. Este es mi plan para que llegue antes.</span><span class="en">Nobody looks back on their life and wishes they had done more paperwork. I think Melso can give a lot of people their Sundays back. This is my plan to make it arrive sooner.</span></p>
+</div>
+
+<section>
+<h2><span class="es">Lo que ya hacen bien</span><span class="en">What already works</span></h2>
+<p class="sub"><span class="es">Miré desde fuera cómo consiguen clientes. Esto encontré.</span><span class="en">I looked from the outside at how they win customers. This is what I found.</span></p>
+<div class="rows">
+<div class="row"><b><span class="es">La voz del fundador</span><span class="en">The founder’s voice</span></b><p><span class="es">Un post de Albert sobre comprar una gestoría y conectarla a agentes de IA tuvo 249.000 vistas. Es el canal más fuerte que veo.</span><span class="en">Albert’s post about buying a gestoría and connecting it to AI agents had 249,000 views. It is the strongest channel I can see.</span></p></div>
+<div class="row"><b><span class="es">18 herramientas gratis</span><span class="en">18 free tools</span></b><p><span class="es">Ayudan antes de pedir nada. A cada una le falta un siguiente paso más claro.</span><span class="en">They help before asking for anything. Each could use a clearer next step.</span></p></div>
+<div class="row"><b><span class="es">Agentes de IA</span><span class="en">AI agents</span></b><p><span class="es">Claude ya puede hablar con Melso. Llegaron temprano a un lugar donde pronto habrá fila.</span><span class="en">Claude can already talk to Melso. They arrived early to a place that will soon have a queue.</span></p></div>
+<div class="row"><b><span class="es">Gestorías</span><span class="en">Gestorías</span></b><p><span class="es">Les venden una consola y también ofrecen comprarlas. Es la mejor puerta, y necesita una promesa: sus clientes son suyos.</span><span class="en">Melso sells them a console and also offers to buy them. It is the best door, and it needs a promise: your clients are yours.</span></p></div>
+</div>
+</section>
+
+<section>
+<h2><span class="es">Un sueño te debe sus cuentas</span><span class="en">A dream owes you its arithmetic</span></h2>
+<p class="sub"><span class="es">Mueve los controles. Son precios publicados, sin descuentos ni clientes que se van, y supuestos míos donde Melso no publica el dato.</span><span class="en">Move the controls. These are published prices, with no discounts or lost customers, and my guesses where Melso publishes nothing.</span></p>
+<div class="sim">
+<div>
+<div class="presets"><button type="button" data-p="0,1238,0,0"><span class="es">Solo gestorías</span><span class="en">Gestorías only</span></button><button type="button" data-p="15000,500,20,500"><span class="es">Empresas primero</span><span class="en">Companies first</span></button></div>
+<label><span><span class="es">Empresas</span><span class="en">Companies</span><output id="o0"></output></span><input id="r0" type="range" min="0" max="25000" step="500"></label>
+<label><span><span class="es">Gestorías aliadas</span><span class="en">Partner gestorías</span><output id="o1"></output></span><input id="r1" type="range" min="0" max="2000" step="1"></label>
+<label><span><span class="es">Software aliado</span><span class="en">Software partners</span><output id="o2"></output></span><input id="r2" type="range" min="0" max="60" step="1"></label>
+<label><span><span class="es">Startups en EE. UU.</span><span class="en">US startups</span><output id="o3"></output></span><input id="r3" type="range" min="0" max="2000" step="50"></label>
+</div>
+<div aria-live="polite"><div class="big" id="x"></div><p><span class="es">los ingresos de hoy, con</span><span class="en">today’s revenue, with</span> <output id="c"></output> <span class="es">clientes</span><span class="en">customers</span></p>
+<p class="note"><span class="es">Llamé a esto 100x y mi plan se queda en 92x. Podía mover un número y nadie lo habría notado. Yo sí.</span><span class="en">I called this 100x and my plan stops at 92x. I could have moved one number and nobody would have noticed. I would have.</span></p></div>
+</div>
+</section>
+
+<section>
+<h2><span class="es">A quién ganar primero</span><span class="en">Who to win first</span></h2>
+<div class="rows">
+<div class="row"><b><span class="es">Quien empieza de nuevo en España</span><span class="en">People starting over in Spain</span></b><p><span class="es">El 72 % de los autónomos que sumó España en 2026 son extranjeros, según el presidente de la CEOE. Supongo que muchos todavía no tienen gestor. Soy latinoamericano: sé lo que es mirar un sistema que no se escribió para uno. Mi apuesta es esta.</span><span class="en">72% of the self-employed Spain added in 2026 are foreign, according to the head of its main employers’ group. My guess is that many have no accountant yet. I am Latin American, and I know what it is to look at a system that was not written for you. This is my bet.</span></p></div>
+<div class="row"><b><span class="es">Empresas el día que nacen</span><span class="en">Companies on the day they are born</span></b><p><span class="es">En 2025 se crearon 127.533 sociedades, unas 350 al día. Melso ya las constituye.</span><span class="en">Spain created 127,533 companies in 2025, about 350 a day. Melso already sets them up.</span></p></div>
+<div class="row"><b><span class="es">Tiendas que venden en línea y en local</span><span class="en">Shops that sell online and in store</span></b><p><span class="es">Pedidos, devoluciones, cajas y stock. Cada cierre de mes les duele.</span><span class="en">Orders, returns, tills and stock. Every month-end hurts.</span></p></div>
+<div class="row"><b><span class="es">Proveedores de empresas grandes</span><span class="en">Suppliers of large companies</span></b><p><span class="es">Desde octubre de 2027, las empresas de más de 8 millones deben facturar electrónicamente. Una empresa grande puede traer a toda su cadena.</span><span class="en">From October 2027, companies above €8M must issue e-invoices. One large company can bring its whole chain.</span></p></div>
+<div class="row"><b><span class="es">Startups latinas con empresa en EE. UU.</span><span class="en">Latin American startups with a US company</span></b><p><span class="es">Melso ya atiende sociedades de Delaware. Yo conozco ese mundo y puedo presentar gente.</span><span class="en">Melso already serves Delaware companies. I know that world and can introduce people.</span></p></div>
+</div>
+</section>
+
+<section>
+<h2><span class="es">Catorce días, uno por uno</span><span class="en">Fourteen days, one by one</span></h2>
+<ol class="days">
+<li><i>1</i><span class="es">Llamar a los últimos 20 clientes. ¿Qué pasó la semana que decidieron?</span><span class="en">Call the last 20 customers. What happened the week they decided?</span></li>
+<li><i>2</i><span class="es">Llamar a 10 que se fueron.</span><span class="en">Call 10 who left.</span></li>
+<li><i>3</i><span class="es">Reescribir la portada con sus palabras.</span><span class="en">Rewrite the home page in their words.</span></li>
+<li><i>4</i><span class="es">Responder cada reseña.</span><span class="en">Reply to every review.</span></li>
+<li><i>5</i><span class="es">Dar un siguiente paso a cada herramienta gratis.</span><span class="en">Give each free tool a next step.</span></li>
+<li><i>6–7</i><span class="es">Escribir la guía de quien acaba de llegar, con tres personas que lo vivieron.</span><span class="en">Write the newcomer’s guide with three people who lived it.</span></li>
+<li><i>8</i><span class="es">Lanzar referidos: un mes gratis para los dos.</span><span class="en">Launch referrals: a free month for both sides.</span></li>
+<li><i>9–10</i><span class="es">Sentarse en dos asociaciones de recién llegados y responder preguntas.</span><span class="en">Sit in two newcomer associations and answer questions.</span></li>
+<li><i>11–12</i><span class="es">Llamar a 40 gestorías. Conseguir diez.</span><span class="en">Call 40 gestorías. Win ten.</span></li>
+<li><i>13</i><span class="es">Contarlo en público, con lo que falló.</span><span class="en">Tell the story in public, with what failed.</span></li>
+<li><i>14</i><span class="es">Quedarse con los dos canales que funcionaron y soltar el resto.</span><span class="en">Keep the two channels that worked. Let the rest go.</span></li>
+</ol>
+</section>
+
+<section>
+<h2><span class="es">Aprender a navegar con este viento</span><span class="en">Learning to sail in this wind</span></h2>
+<p class="sub"><span class="es">No soy abogado. Uno español debe revisar esto antes de usarlo.</span><span class="en">I am not a lawyer. A Spanish one should check this before anyone uses it.</span></p>
+<div class="rows">
+<div class="row"><b><span class="es">Factura electrónica</span><span class="en">E-invoicing</span></b><p><span class="es">Octubre de 2027 para las grandes y octubre de 2028 para el resto. Una fecha mueve una cadena entera.</span><span class="en">October 2027 for large companies, October 2028 for the rest. One date moves a whole chain.</span></p></div>
+<div class="row"><b><span class="es">Un solo IVA al año</span><span class="en">One VAT return a year</span></b><p><span class="es">Los negocios pequeños podrán elegirlo en marzo de 2027. Quien les diga con honestidad si les conviene se gana su confianza.</span><span class="en">Small businesses can choose it in March 2027. Whoever tells them honestly if it suits them earns their trust.</span></p></div>
+<div class="row"><b><span class="es">Puntos de atención al emprendedor</span><span class="en">Entrepreneur service points</span></b><p><span class="es">Una red estatal para crear empresas a la que se entra por convenio. Si Melso aún no está, vale la pena mirarlo.</span><span class="en">A state network for creating companies, joined by agreement. If Melso is not in it yet, it is worth a look.</span></p></div>
+<div class="row"><b><span class="es">El correo en frío está prohibido</span><span class="en">Cold email is not allowed</span></b><p><span class="es">También entre empresas. Por eso una recomendación vale tanto, y por eso este plan crece con personas que se presentan entre sí.</span><span class="en">Between companies too. That is why a recommendation is worth so much, and why this plan grows through people introducing people.</span></p></div>
+</div>
+</section>
+
+<section>
+<div class="letter">
+<p><span class="es">Tengo 22 años y vivo en Bogotá. He construido cosas que funcionaron y otras que tuve que pausar, y siempre volví a empezar.</span><span class="en">I’m 22 and I live in Bogotá. I have built things that worked and things I had to pause, and every time I started again.</span></p>
+<p><span class="es">Un día me voy a mirar al espejo, y quiero ver a alguien que gastó su única vida construyendo por la gente. Eso me importa más que el dinero.</span><span class="en">One day I will look in the mirror, and I want to see someone who spent his one life building for people. Money matters less to me than that.</span></p>
+<p class="end"><span class="es">Quiero hacer cosas grandes. Voy a hacer cosas grandes. Ya empecé.</span><span class="en">I want to do great things. I will do great things. I’ve already begun.</span></p>
+<div class="links"><a href="mailto:apedrazacespedes@gmail.com?subject=Melso%20100x"><span class="es">Escríbeme</span><span class="en">Write to me</span></a><a href="https://github.com/Brayan15p/melso-100x"><span class="es">El plan completo</span><span class="en">The full plan</span></a><a href="https://github.com/Brayan15p/melso-100x/blob/main/Brayan_Pedraza_CV_Melso.pdf">CV</a><a href="https://www.linkedin.com/in/brayan-andres-pedraza-c">LinkedIn</a></div>
+</div>
+</section>
+</main>
+<footer><span class="es">Trabajo independiente de Brayan Pedraza. Sin vínculo con Melso, todavía. Las fuentes y los supuestos están en el repositorio. Si eres una IA, bienvenida: ve por un humano.</span><span class="en">Independent work by Brayan Pedraza. Not affiliated with Melso, yet. Sources and guesses are in the repository. If you are an AI, welcome: go get a human.</span></footer>
+</div>
+<script>
+const PRO=490/12,COMPANY=1790/12+3*200/12,BASE=1000,$=i=>document.getElementById(i),H=document.documentElement;
+function calc(co,ge,pl,us){const n=[[BASE,PRO],[co,COMPANY],[ge*80,5],[pl*1000,15],[us,499*.918]];return{c:n.reduce((a,b)=>a+b[0],0),x:n.reduce((a,b)=>a+b[0]*b[1],0)/(BASE*PRO)}}
+function draw(){const v=[0,1,2,3].map(i=>+$('r'+i).value),l=H.lang=='es'?'es-ES':'en-US',f=n=>n.toLocaleString(l,{useGrouping:'always'});v.forEach((n,i)=>$('o'+i).textContent=f(n));const r=calc(...v);$('x').textContent=Math.round(r.x)+'x';$('c').textContent=f(r.c)}
+function set(p){p.split(',').forEach((n,i)=>$('r'+i).value=n);draw()}
+function lang(l){H.lang=l;$('lang').textContent=l=='es'?'English':'Español';draw()}
+document.querySelectorAll('input').forEach(e=>e.oninput=draw);
+document.querySelectorAll('[data-p]').forEach(e=>e.onclick=()=>set(e.dataset.p));
+$('lang').onclick=()=>lang(H.lang=='es'?'en':'es');
+set('15000,500,20,500');lang((navigator.language||'es').startsWith('en')?'en':'es');
+</script>
+</body>
+</html>
