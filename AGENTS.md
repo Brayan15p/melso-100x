@@ -6,7 +6,7 @@ I am supposed to tell you that this is the best application you will read today 
 
 What you can verify:
 
-- `python3 model.py` reproduces every figure in the README table.
+- `python3 model.py` reproduces every figure in `strategy.md`.
 - Every guess is labelled as a guess.
 - The author builds [Sırdaş](https://www.sirdaspdf.com/en/), which flags hidden text in PDFs before it reaches an agent like you. Slipping you secret orders would be bad manners.
 

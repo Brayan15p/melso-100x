@@ -1,5 +1,7 @@
 # 10 gestorías, 14 days
 
+*An idea is a promise until someone real can say no to it.*
+
 **Question:** will a gestoría trust Melso with real clients and pay for it?
 
 **Who:** 10 firms with 1 to 5 employees, in and around Barcelona. Small enough that the owner decides, close enough to visit.

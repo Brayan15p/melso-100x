@@ -1,5 +1,7 @@
 # Companies first
 
+*A company is a group of people who decided to build something together. Then the invoices arrived.*
+
 At list price, 20,000 companies bring in about as much as 100,000 self-employed customers. They also have payroll, suppliers and month-end pain all year, so they need more than a tax deadline.
 
 ## Who first

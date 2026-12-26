@@ -1,5 +1,7 @@
 # What I would improve
 
+*I write this with respect. It is easy to point at a building from the street. I would rather come in and carry bricks.*
+
 In order. Each one makes a gestoría or a company more willing to say yes.
 
 | # | Improve | Why | Done when |

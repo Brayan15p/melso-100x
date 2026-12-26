@@ -1,5 +1,7 @@
 # Other countries
 
+*Every country invented its own form. Every person filling it in would rather be somewhere else.*
+
 **Enter through local accountants, with Melso drafting and them signing.** That avoids asking for trust and a licence on day one. It reuses the gestoría console, and the only new part is the hardest one: a correct tax engine for each country.
 
 ## Three gates before any new country
